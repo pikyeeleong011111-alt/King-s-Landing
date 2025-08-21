@@ -5,26 +5,26 @@ import { Quote } from "lucide-react";
 
 const testimonials = [
   {
-    name: '玩家小王',
-    quote: '這是我玩過最棒的平台，出金速度超快，遊戲種類也很多！客服非常有耐心，體驗一流。',
+    name: 'Player Wang',
+    quote: 'This is the best platform I have ever played on. The withdrawal speed is super fast, and there are many types of games! The customer service is very patient, and the experience is first-class.',
     avatar: 'https://placehold.co/100x100.png',
     aiHint: 'male portrait'
   },
   {
-    name: '幸运女神',
-    quote: '在这里赢了一大笔奖金！界面很漂亮，玩起来非常流畅。强烈推荐给所有喜欢刺激的朋友。',
+    name: 'LuckyGoddess',
+    quote: 'Won a huge prize here! The interface is beautiful, and it runs very smoothly. Highly recommended to all friends who like excitement.',
     avatar: 'https://placehold.co/100x100.png',
     aiHint: 'female portrait'
   },
   {
-    name: '老手阿明',
-    quote: '作为一名老玩家，888KING的专业性和可靠性让我非常放心。优惠活动也很给力，值得信赖。',
+    name: 'Veteran Ming',
+    quote: 'As a veteran player, the professionalism and reliability of 888KING make me very assured. The promotional activities are also very generous, trustworthy.',
     avatar: 'https://placehold.co/100x100.png',
     aiHint: 'mature man'
   },
   {
-    name: '游戏新手',
-    quote: '我是第一次玩在线游戏，这里的指引很清晰，很容易上手。而且AI推荐的游戏真的很好玩！',
+    name: 'GameNewbie',
+    quote: 'This is my first time playing online games. The instructions here are very clear and easy to get started. And the games recommended by AI are really fun!',
     avatar: 'https://placehold.co/100x100.png',
     aiHint: 'young person'
   },
@@ -35,7 +35,7 @@ const TestimonialsSection = () => {
     <section id="testimonials" className="py-16 sm:py-24 bg-card">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center font-headline mb-12">
-          玩家见证
+          Player Testimonials
         </h2>
         <Carousel
           opts={{

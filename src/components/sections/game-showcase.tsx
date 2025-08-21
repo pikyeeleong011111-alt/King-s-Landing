@@ -5,29 +5,29 @@ import { Gamepad2, Dices, Heart, Star } from 'lucide-react';
 
 const games = [
   {
-    title: '神龍寶藏',
-    description: '探索古老的神龍寶藏，贏取豐厚獎勵。',
+    title: "Dragon's Treasure",
+    description: 'Explore ancient dragon treasures and win great rewards.',
     icon: <Gamepad2 className="h-6 w-6 text-accent" />,
     image: 'https://placehold.co/600x400.png',
     aiHint: 'fantasy slot'
   },
   {
-    title: '皇家輪盤',
-    description: '體驗經典輪盤的刺激與優雅。',
+    title: 'Royal Roulette',
+    description: 'Experience the excitement and elegance of classic roulette.',
     icon: <Dices className="h-6 w-6 text-accent" />,
     image: 'https://placehold.co/600x400.png',
     aiHint: 'roulette wheel'
   },
   {
-    title: '黑傑克高手',
-    description: '挑戰莊家，向21點進發。',
+    title: 'Blackjack Master',
+    description: 'Challenge the dealer and aim for 21.',
     icon: <Heart className="h-6 w-6 text-accent" />,
     image: 'https://placehold.co/600x400.png',
     aiHint: 'playing cards'
   },
   {
-    title: '星際大戰',
-    description: '在星際間穿梭，尋找宇宙的寶藏。',
+    title: 'Star Quest',
+    description: 'Travel through the stars to find cosmic treasures.',
     icon: <Star className="h-6 w-6 text-accent" />,
     image: 'https://placehold.co/600x400.png',
     aiHint: 'space arcade'
@@ -39,7 +39,7 @@ const GameShowcaseSection = () => {
     <section id="games" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center font-headline mb-12">
-          热门游戏
+          Popular Games
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {games.map((game, index) => (
@@ -62,7 +62,7 @@ const GameShowcaseSection = () => {
                 <p className="text-muted-foreground">{game.description}</p>
               </CardContent>
               <CardFooter>
-                <Button className="w-full bg-primary/90 hover:bg-primary">即刻開玩</Button>
+                <Button className="w-full bg-primary/90 hover:bg-primary">Play Now</Button>
               </CardFooter>
             </Card>
           ))}

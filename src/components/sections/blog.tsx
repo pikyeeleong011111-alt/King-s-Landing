@@ -5,20 +5,20 @@ import { Newspaper, ArrowRight } from 'lucide-react';
 
 const blogPosts = [
   {
-    title: '如何在「神龍寶藏」中獲得最大勝利',
-    excerpt: '我們將分享一些專業技巧，幫助您在最新的熱門遊戲中提高勝率...',
+    title: 'How to Maximize Your Wins in "Dragon\'s Treasure"',
+    excerpt: 'We share some pro tips to help you improve your win rate in the latest hit game...',
     image: 'https://placehold.co/600x400.png',
     aiHint: 'gaming strategy'
   },
   {
-    title: '負責任博彩的重要性',
-    excerpt: '享受遊戲的同時，我們也關心您的健康。了解如何進行負責任的博彩。',
+    title: 'The Importance of Responsible Gaming',
+    excerpt: 'While you enjoy the games, we also care about your well-being. Learn how to practice responsible gaming.',
     image: 'https://placehold.co/600x400.png',
     aiHint: 'responsible gambling'
   },
   {
-    title: '最新支付方式上線：加密貨幣',
-    excerpt: '我們現在支持使用比特幣和以太坊進行存取款，更快速，更安全。',
+    title: 'New Payment Method: Cryptocurrency',
+    excerpt: 'We now support deposits and withdrawals using Bitcoin and Ethereum for faster, more secure transactions.',
     image: 'https://placehold.co/600x400.png',
     aiHint: 'cryptocurrency payment'
   },
@@ -29,7 +29,7 @@ const BlogSection = () => {
     <section id="blog" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center font-headline mb-12">
-          官方博客
+          Official Blog
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {blogPosts.map((post, index) => (
@@ -53,7 +53,7 @@ const BlogSection = () => {
                 </CardContent>
                 <CardFooter>
                   <Button variant="link" className="p-0 text-accent">
-                    阅读更多 <ArrowRight className="ml-2 h-4 w-4" />
+                    Read More <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
                 </CardFooter>
               </div>

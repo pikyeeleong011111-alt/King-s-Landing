@@ -5,14 +5,14 @@ import Image from "next/image";
 
 const promotions = [
     {
-        title: "新會員首存送100%",
-        description: "立即註冊，首次存款即可獲得100%獎金，最高可達$500！",
+        title: "100% Welcome Bonus",
+        description: "Sign up now and get a 100% bonus on your first deposit, up to $500!",
         image: "https://placehold.co/800x600.png",
         aiHint: "welcome bonus"
     },
     {
-        title: "VIP皇家俱樂部",
-        description: "加入我們的VIP計劃，享受專屬禮遇、現金回饋和個人化服務。",
+        title: "VIP Royal Club",
+        description: "Join our VIP program to enjoy exclusive benefits, cash rebates, and personalized service.",
         image: "https://placehold.co/800x600.png",
         aiHint: "vip program"
     }
@@ -23,7 +23,7 @@ const PromotionsSection = () => {
     <section id="promotions" className="py-16 sm:py-24 bg-card">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center font-headline mb-12">
-          最新优惠
+          Latest Promotions
         </h2>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {promotions.map((promo, index) => (
@@ -48,7 +48,7 @@ const PromotionsSection = () => {
                         </CardContent>
                         <div className="p-6 pt-0">
                             <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
-                                了解詳情
+                                Learn More
                             </Button>
                         </div>
                     </div>

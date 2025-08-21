@@ -15,9 +15,9 @@ import { Skeleton } from "../ui/skeleton";
 
 const FormSchema = z.object({
   viewingHistory: z.string().min(10, {
-    message: "观看历史必须至少包含10个字符。",
+    message: "Viewing history must be at least 10 characters.",
   }).max(500, {
-    message: "观看历史不能超过500个字符。",
+    message: "Viewing history must not be longer than 500 characters.",
   }),
 });
 
@@ -43,8 +43,8 @@ const AiRecommenderSection = () => {
       console.error(error);
       toast({
         variant: "destructive",
-        title: "推荐出错了",
-        description: "无法获取游戏推荐，请稍后再试。",
+        title: "Error fetching recommendations",
+        description: "Could not get game recommendations. Please try again later.",
       });
     } finally {
       setIsLoading(false);
@@ -55,10 +55,10 @@ const AiRecommenderSection = () => {
     <section id="ai-recommender" className="py-16 sm:py-24 bg-background">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-bold text-center font-headline mb-4">
-          AI 游戏推荐
+          AI Game Recommender
         </h2>
         <p className="text-center text-muted-foreground max-w-2xl mx-auto mb-12">
-        告诉我们您喜欢观看的游戏直播或视频，我们的人工智能将为您量身推荐您可能喜欢的游戏。
+        Tell us what game streams or videos you enjoy watching, and our AI will recommend games you might like.
         </p>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
@@ -66,10 +66,10 @@ const AiRecommenderSection = () => {
             <CardHeader>
               <CardTitle className="flex items-center">
                 <Wand2 className="mr-2 text-accent" />
-                <span className="font-headline">寻找您的下一款最爱</span>
+                <span className="font-headline">Find Your Next Favorite</span>
               </CardTitle>
               <CardDescription>
-              例如：“我喜欢看《艾尔登法环》和《博德之门3》的直播。”
+              For example: "I like watching streams of Elden Ring and Baldur's Gate 3."
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -80,10 +80,10 @@ const AiRecommenderSection = () => {
                     name="viewingHistory"
                     render={({ field }) => (
                       <FormItem>
-                        <FormLabel>您的观看历史</FormLabel>
+                        <FormLabel>Your Viewing History</FormLabel>
                         <FormControl>
                           <Textarea
-                            placeholder="在这里输入您的观看历史..."
+                            placeholder="Enter your viewing history here..."
                             className="resize-none"
                             rows={5}
                             {...field}
@@ -97,10 +97,10 @@ const AiRecommenderSection = () => {
                     {isLoading ? (
                       <>
                         <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                        正在生成推荐...
+                        Generating Recommendations...
                       </>
                     ) : (
-                      "获取推荐"
+                      "Get Recommendations"
                     )}
                   </Button>
                 </form>
@@ -110,9 +110,9 @@ const AiRecommenderSection = () => {
 
           <Card className="min-h-[300px]">
             <CardHeader>
-                <CardTitle className="font-headline">为您推荐</CardTitle>
+                <CardTitle className="font-headline">Recommended For You</CardTitle>
                 <CardDescription>
-                根据您的喜好，我们为您挑选了以下游戏。
+                Based on your preferences, here are some games we've picked for you.
                 </CardDescription>
             </CardHeader>
             <CardContent>
@@ -144,7 +144,7 @@ const AiRecommenderSection = () => {
               )}
               {!isLoading && (!recommendations || recommendations.recommendations.length === 0) && (
                 <div className="text-center text-muted-foreground pt-8">
-                    <p>您的推荐将显示在这里。</p>
+                    <p>Your recommendations will appear here.</p>
                 </div>
               )}
             </CardContent>

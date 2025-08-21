@@ -18,26 +18,26 @@ const Header = () => {
               href="#games"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
-              游戏
+              Games
             </Link>
             <Link
               href="#promotions"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
-              优惠
+              Promotions
             </Link>
             <Link
               href="#blog"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
-              博客
+              Blog
             </Link>
           </nav>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
-          <Button variant="ghost">登录</Button>
+          <Button variant="ghost">Log In</Button>
           <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
-            立即注册
+            Sign Up Now
           </Button>
         </div>
       </div>
