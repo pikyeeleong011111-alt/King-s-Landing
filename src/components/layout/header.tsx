@@ -30,6 +30,12 @@ const Header = () => {
             >
               About Us
             </Link>
+            <Link
+              href="#contact-us"
+              className="transition-colors hover:text-foreground/80 text-foreground/60"
+            >
+              Contact Us
+            </Link>
           </nav>
         </div>
         <div className="flex flex-1 items-center justify-end space-x-2">
