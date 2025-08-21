@@ -22,7 +22,7 @@ const games = [
     title: 'Blackjack Master',
     description: 'Challenge the dealer and aim for 21.',
     icon: <Heart className="h-6 w-6 text-accent" />,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755782343/raw_z8xvws.png',
     aiHint: 'playing cards'
   },
   {
