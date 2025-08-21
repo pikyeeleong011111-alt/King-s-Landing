@@ -7,7 +7,7 @@ const HeroSection = () => {
         <div className="absolute inset-0 bg-grid-slate-100/[0.04] bg-[bottom_1px_center] dark:bg-grid-slate-400/[0.05] dark:bg-bottom mask-image:[linear-gradient(to_bottom,transparent,white,transparent)]"></div>
         <div className="container mx-auto px-4 text-center relative">
             <h1 className="text-4xl md:text-6xl font-bold font-headline text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-600">
-            Welcome to 888KING
+            888King Slot PNG Download Free – Transparent Background Logo
             </h1>
             <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
             Experience royal-class online entertainment with an unparalleled selection of games and generous rewards.
