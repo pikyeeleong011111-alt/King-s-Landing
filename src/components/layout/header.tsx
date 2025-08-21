@@ -19,12 +19,6 @@ const Header = () => {
               Games
             </Link>
             <Link
-              href="/promotions"
-              className="transition-colors hover:text-foreground/80 text-foreground/60"
-            >
-              Promotions
-            </Link>
-            <Link
               href="/about"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
