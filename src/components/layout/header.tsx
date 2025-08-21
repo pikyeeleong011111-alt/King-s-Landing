@@ -1,7 +1,15 @@
+
+"use client"
+
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
+import { Menu, X } from 'lucide-react';
+import React from 'react';
 
 const Header = () => {
+  const [isOpen, setIsOpen] = React.useState(false);
+
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-14 max-w-screen-2xl items-center">
@@ -32,7 +40,54 @@ const Header = () => {
             </Link>
           </nav>
         </div>
-        <div className="flex flex-1 items-center justify-end space-x-2">
+
+        <div className="flex flex-1 items-center justify-end space-x-2 md:hidden">
+          <Sheet open={isOpen} onOpenChange={setIsOpen}>
+            <SheetTrigger asChild>
+              <Button variant="ghost" size="icon">
+                <Menu className="h-6 w-6" />
+                <span className="sr-only">Open menu</span>
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+              <div className="flex flex-col h-full">
+                <div className="flex justify-between items-center p-4 border-b">
+                    <h2 className="text-lg font-semibold">Menu</h2>
+                    <SheetClose asChild>
+                        <Button variant="ghost" size="icon">
+                            <X className="h-6 w-6" />
+                        </Button>
+                    </SheetClose>
+                </div>
+                <nav className="flex flex-col gap-4 p-4 text-lg">
+                  <SheetClose asChild>
+                    <Link href="/#games" className="transition-colors hover:text-foreground/80 text-foreground/60">
+                      Games
+                    </Link>
+                  </SheetClose>
+                  <SheetClose asChild>
+                    <Link href="/about" className="transition-colors hover:text-foreground/80 text-foreground/60">
+                      About Us
+                    </Link>
+                  </SheetClose>
+                  <SheetClose asChild>
+                    <Link href="/contact" className="transition-colors hover:text-foreground/80 text-foreground/60">
+                      Contact Us
+                    </Link>
+                  </SheetClose>
+                </nav>
+                <div className="mt-auto p-4 border-t space-y-2">
+                    <Button variant="ghost" className="w-full justify-start">Log In</Button>
+                    <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
+                        Sign Up Now
+                    </Button>
+                </div>
+              </div>
+            </SheetContent>
+          </Sheet>
+        </div>
+
+        <div className="hidden md:flex flex-1 items-center justify-end space-x-2">
           <Button variant="ghost">Log In</Button>
           <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
             Sign Up Now
