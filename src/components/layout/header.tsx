@@ -13,25 +13,25 @@ const Header = () => {
           </Link>
           <nav className="hidden md:flex items-center space-x-6 text-sm font-medium">
             <Link
-              href="#games"
+              href="/#games"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
               Games
             </Link>
             <Link
-              href="#promotions"
+              href="/#promotions"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
               Promotions
             </Link>
             <Link
-              href="#about-us"
+              href="/about"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
               About Us
             </Link>
             <Link
-              href="#contact-us"
+              href="/#contact-us"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
               Contact Us
