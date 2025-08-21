@@ -29,7 +29,7 @@ const games = [
     title: 'Star Quest',
     description: 'Travel through the stars to find cosmic treasures.',
     icon: <Star className="h-6 w-6 text-accent" />,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755782483/raw_jckevp.png',
     aiHint: 'space arcade'
   },
 ];
