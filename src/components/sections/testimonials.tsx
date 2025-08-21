@@ -25,7 +25,7 @@ const testimonials = [
   {
     name: 'GameNewbie',
     quote: 'This is my first time playing online games. The instructions here are very clear and easy to get started. And the games recommended by AI are really fun!',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755780052/raw_j5o6i9.png',
     aiHint: 'young person'
   },
 ];
