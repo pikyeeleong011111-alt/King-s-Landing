@@ -131,14 +131,14 @@ const ContactPage = () => {
                         <Phone className="h-8 w-8 text-primary mr-4 mt-1 flex-shrink-0" />
                         <div>
                             <h3 className="font-bold text-xl font-headline">Call Us</h3>
-                            <p className="text-muted-foreground">+1 (800) 123-4567</p>
+                            <p className="text-muted-foreground">+675 7123 4567</p>
                         </div>
                     </div>
                     <div className="flex items-start">
                         <MapPin className="h-8 w-8 text-primary mr-4 mt-1 flex-shrink-0" />
                         <div>
                             <h3 className="font-bold text-xl font-headline">Visit Us</h3>
-                            <p className="text-muted-foreground">123 Royal Plaza, King's Landing, WL 88888</p>
+                            <p className="text-muted-foreground">123 Visionary Avenue, Port Moresby, NCD 121, Papua New Guinea</p>
                         </div>
                     </div>
                 </div>
