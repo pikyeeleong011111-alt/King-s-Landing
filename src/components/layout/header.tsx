@@ -31,7 +31,7 @@ const Header = () => {
               About Us
             </Link>
             <Link
-              href="/#contact-us"
+              href="/contact"
               className="transition-colors hover:text-foreground/80 text-foreground/60"
             >
               Contact Us
