@@ -15,7 +15,7 @@ const games = [
     title: 'Royal Roulette',
     description: 'Experience the excitement and elegance of classic roulette.',
     icon: <Dices className="h-6 w-6 text-accent" />,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755782062/raw_adyxdj.png',
     aiHint: 'roulette wheel'
   },
   {
