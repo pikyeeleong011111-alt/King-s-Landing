@@ -4,8 +4,9 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: "King's Landing",
-  description: 'Experience the thrill of 888KING.',
+  title: '888King Slot PNG Download Free – Transparent Background Logo',
+  description: 'Download Free 888King Slot PNG with transparent background. High-quality casino game logo image, easy to use for design, gaming, and branding.',
+  keywords: '888king app,888king apk,888king online,888 king slot,888king login,888king slot png',
 };
 
 export default function RootLayout({
