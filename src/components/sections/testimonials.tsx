@@ -13,7 +13,7 @@ const testimonials = [
   {
     name: 'LuckyGoddess',
     quote: 'Won a huge prize here! The interface is beautiful, and it runs very smoothly. Highly recommended to all friends who like excitement.',
-    avatar: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755779099/raw_tr1efi.png',
+    avatar: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755779557/raw_xuihbo.png',
     aiHint: 'female portrait'
   },
   {
