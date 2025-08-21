@@ -1,4 +1,4 @@
-import { Crown, Dribbble, Github, Twitter } from 'lucide-react';
+import { Dribbble, Github, Twitter } from 'lucide-react';
 import Link from 'next/link';
 
 const Footer = () => {
@@ -31,7 +31,6 @@ const Footer = () => {
           </div>
           <div className="mt-8 md:mt-0 md:order-1">
             <p className="text-center text-base text-muted-foreground flex items-center justify-center">
-              <Crown className="h-5 w-5 mr-2 text-primary" />
               &copy; 2024 888KING. All rights reserved.
             </p>
           </div>
