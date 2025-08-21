@@ -41,51 +41,52 @@ const Header = () => {
           </nav>
         </div>
 
-        <div className="flex flex-1 items-center justify-end space-x-2 md:hidden">
-          <Sheet open={isOpen} onOpenChange={setIsOpen}>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">Open menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] sm:w-[400px]">
-              <div className="flex flex-col h-full">
-                <div className="flex justify-between items-center p-4 border-b">
-                    <h2 className="text-lg font-semibold">Menu</h2>
+        <div className="flex flex-1 items-center justify-end space-x-2">
+            <div className="md:hidden flex items-center space-x-2">
+                <Button variant="ghost" size="sm">Log In</Button>
+                <Button size="sm" className="bg-accent text-accent-foreground hover:bg-accent/90">
+                    Sign Up
+                </Button>
+            </div>
+            <Sheet open={isOpen} onOpenChange={setIsOpen}>
+                <SheetTrigger asChild>
+                <Button variant="ghost" size="icon" className="md:hidden">
+                    <Menu className="h-6 w-6" />
+                    <span className="sr-only">Open menu</span>
+                </Button>
+                </SheetTrigger>
+                <SheetContent side="right" className="w-[300px] sm:w-[400px] md:hidden">
+                <div className="flex flex-col h-full">
+                    <div className="flex justify-between items-center p-4 border-b">
+                        <h2 className="text-lg font-semibold">Menu</h2>
+                        <SheetClose asChild>
+                            <Button variant="ghost" size="icon">
+                                <X className="h-6 w-6" />
+                            </Button>
+                        </SheetClose>
+                    </div>
+                    <nav className="flex flex-col gap-4 p-4 text-lg">
                     <SheetClose asChild>
-                        <Button variant="ghost" size="icon">
-                            <X className="h-6 w-6" />
-                        </Button>
+                        <Link href="/#games" className="transition-colors hover:text-foreground/80 text-foreground/60">
+                        Games
+                        </Link>
                     </SheetClose>
+                    <SheetClose asChild>
+                        <Link href="/about" className="transition-colors hover:text-foreground/80 text-foreground/60">
+                        About Us
+                        </Link>
+                    </SheetClose>
+                    <SheetClose asChild>
+                        <Link href="/contact" className="transition-colors hover:text-foreground/80 text-foreground/60">
+                        Contact Us
+                        </Link>
+                    </SheetClose>
+                    </nav>
                 </div>
-                <nav className="flex flex-col gap-4 p-4 text-lg">
-                  <SheetClose asChild>
-                    <Link href="/#games" className="transition-colors hover:text-foreground/80 text-foreground/60">
-                      Games
-                    </Link>
-                  </SheetClose>
-                  <SheetClose asChild>
-                    <Link href="/about" className="transition-colors hover:text-foreground/80 text-foreground/60">
-                      About Us
-                    </Link>
-                  </SheetClose>
-                  <SheetClose asChild>
-                    <Link href="/contact" className="transition-colors hover:text-foreground/80 text-foreground/60">
-                      Contact Us
-                    </Link>
-                  </SheetClose>
-                </nav>
-                <div className="mt-auto p-4 border-t space-y-2">
-                    <Button variant="ghost" className="w-full justify-start">Log In</Button>
-                    <Button className="w-full bg-accent text-accent-foreground hover:bg-accent/90">
-                        Sign Up Now
-                    </Button>
-                </div>
-              </div>
-            </SheetContent>
-          </Sheet>
+                </SheetContent>
+            </Sheet>
         </div>
+
 
         <div className="hidden md:flex flex-1 items-center justify-end space-x-2">
           <Button variant="ghost">Log In</Button>
