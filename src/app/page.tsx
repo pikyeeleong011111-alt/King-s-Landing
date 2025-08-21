@@ -4,6 +4,7 @@ import HeroSection from '@/components/sections/hero';
 import GameShowcaseSection from '@/components/sections/game-showcase';
 import TestimonialsSection from '@/components/sections/testimonials';
 import FaqSection from '@/components/sections/faq';
+import InstallationGuideSection from '@/components/sections/installation-guide';
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
         <GameShowcaseSection />
         <TestimonialsSection />
         <FaqSection />
+        <InstallationGuideSection />
       </main>
       <Footer />
     </div>
