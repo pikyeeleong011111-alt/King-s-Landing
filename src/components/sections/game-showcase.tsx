@@ -8,7 +8,7 @@ const games = [
     title: "Dragon's Treasure",
     description: 'Explore ancient dragon treasures and win great rewards.',
     icon: <Gamepad2 className="h-6 w-6 text-accent" />,
-    image: 'https://placehold.co/600x400.png',
+    image: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755782183/raw_esyzcw.png',
     aiHint: 'fantasy slot'
   },
   {
