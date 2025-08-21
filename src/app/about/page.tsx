@@ -11,7 +11,10 @@ const AboutPage = () => {
         <section id="about-us" className="py-16 sm:py-24 bg-background">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-                <h1 className="text-4xl md:text-5xl font-bold font-headline">About 888KING</h1>
+                <h1 className="text-4xl md:text-5xl font-bold font-headline">About Us</h1>
+                <p className="text-muted-foreground mt-4 max-w-2xl mx-auto">
+                    About 888KING
+                </p>
             </div>
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
@@ -27,12 +30,11 @@ const AboutPage = () => {
               </div>
               <div>
                 <Image
-                    src="https://placehold.co/600x400.png"
+                    src="https://res.cloudinary.com/ddoewyjwc/image/upload/v1755778520/raw_xvjlgj.png"
                     alt="Our team"
                     width={600}
                     height={400}
                     className="rounded-lg shadow-2xl w-full h-auto object-cover"
-                    data-ai-hint="team meeting"
                 />
               </div>
             </div>
