@@ -19,7 +19,7 @@ const testimonials = [
   {
     name: 'Veteran Ming',
     quote: 'As a veteran player, the professionalism and reliability of 888KING make me very assured. The promotional activities are also very generous, trustworthy.',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755779708/raw_fptd7b.png',
     aiHint: 'mature man'
   },
   {
