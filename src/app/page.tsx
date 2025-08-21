@@ -3,7 +3,6 @@ import Footer from '@/components/layout/footer';
 import HeroSection from '@/components/sections/hero';
 import GameShowcaseSection from '@/components/sections/game-showcase';
 import PromotionsSection from '@/components/sections/promotions';
-import AiRecommenderSection from '@/components/sections/ai-recommender-section';
 import TestimonialsSection from '@/components/sections/testimonials';
 
 export default function Home() {
@@ -14,7 +13,6 @@ export default function Home() {
         <HeroSection />
         <GameShowcaseSection />
         <PromotionsSection />
-        <AiRecommenderSection />
         <TestimonialsSection />
       </main>
       <Footer />
