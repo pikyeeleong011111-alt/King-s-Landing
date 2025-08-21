@@ -16,10 +16,10 @@ import {
 import { Input } from "@/components/ui/input"
 import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { useToast } from "@/hooks/use-toast"
-import { Mail, Phone, MapPin } from "lucide-react"
+import { Mail, Phone, MapPin, CheckCircle } from "lucide-react"
 import Header from "@/components/layout/header"
 import Footer from "@/components/layout/footer"
+import React from "react"
 
 const formSchema = z.object({
   name: z.string().min(2, {
@@ -34,7 +34,7 @@ const formSchema = z.object({
 })
 
 const ContactPage = () => {
-    const { toast } = useToast()
+    const [submitted, setSubmitted] = React.useState(false)
 
     const form = useForm<z.infer<typeof formSchema>>({
         resolver: zodResolver(formSchema),
@@ -47,10 +47,7 @@ const ContactPage = () => {
     
     function onSubmit(values: z.infer<typeof formSchema>) {
         console.log(values)
-        toast({
-            title: "Message Sent!",
-            description: "Thank you for contacting us. We will get back to you shortly.",
-        })
+        setSubmitted(true)
         form.reset();
     }
 
@@ -73,6 +70,13 @@ const ContactPage = () => {
                         <CardDescription>Fill out the form below and we'll get back to you as soon as possible.</CardDescription>
                     </CardHeader>
                     <CardContent>
+                       {submitted ? (
+                            <div className="flex flex-col items-center justify-center p-8 text-center bg-secondary/30 rounded-lg">
+                                <CheckCircle className="h-16 w-16 text-green-500 mb-4" />
+                                <h3 className="text-2xl font-bold font-headline mb-2">Message Sent!</h3>
+                                <p className="text-muted-foreground">Thank you for contacting us. We will get back to you shortly.</p>
+                            </div>
+                        ) : (
                         <Form {...form}>
                             <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
                                 <FormField
@@ -114,9 +118,10 @@ const ContactPage = () => {
                                     </FormItem>
                                 )}
                                 />
-                                <Button type="submit" className="w-full bg-accent text-accent-foreground hover:bg-accent/90">Send Message</Button>
+                                <Button type="submit" className="w-full">Send Message</Button>
                             </form>
                         </Form>
+                        )}
                     </CardContent>
                 </Card>
                 <div className="flex flex-col justify-center space-y-8 mt-8 lg:mt-0">
