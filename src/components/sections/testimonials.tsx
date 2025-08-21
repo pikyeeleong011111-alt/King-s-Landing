@@ -7,7 +7,7 @@ const testimonials = [
   {
     name: 'Player Wang',
     quote: 'This is the best platform I have ever played on. The withdrawal speed is super fast, and there are many types of games! The customer service is very patient, and the experience is first-class.',
-    avatar: 'https://placehold.co/100x100.png',
+    avatar: 'https://res.cloudinary.com/ddoewyjwc/image/upload/v1755779781/raw_tvf0ih.png',
     aiHint: 'male portrait'
   },
   {
