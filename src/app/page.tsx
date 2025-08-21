@@ -2,7 +2,6 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 import HeroSection from '@/components/sections/hero';
 import GameShowcaseSection from '@/components/sections/game-showcase';
-import PromotionsSection from '@/components/sections/promotions';
 import TestimonialsSection from '@/components/sections/testimonials';
 import FaqSection from '@/components/sections/faq';
 
@@ -13,7 +12,6 @@ export default function Home() {
       <main className="flex-1">
         <HeroSection />
         <GameShowcaseSection />
-        <PromotionsSection />
         <TestimonialsSection />
         <FaqSection />
       </main>
