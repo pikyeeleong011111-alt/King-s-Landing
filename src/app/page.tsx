@@ -5,7 +5,6 @@ import GameShowcaseSection from '@/components/sections/game-showcase';
 import PromotionsSection from '@/components/sections/promotions';
 import AiRecommenderSection from '@/components/sections/ai-recommender-section';
 import TestimonialsSection from '@/components/sections/testimonials';
-import BlogSection from '@/components/sections/blog';
 
 export default function Home() {
   return (
@@ -17,7 +16,6 @@ export default function Home() {
         <PromotionsSection />
         <AiRecommenderSection />
         <TestimonialsSection />
-        <BlogSection />
       </main>
       <Footer />
     </div>
