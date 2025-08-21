@@ -2,6 +2,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/componen
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 import { Gamepad2, Dices, Heart, Star } from 'lucide-react';
+import Link from 'next/link';
 
 const games = [
   {
@@ -62,7 +63,9 @@ const GameShowcaseSection = () => {
                 <p className="text-muted-foreground">{game.description}</p>
               </CardContent>
               <CardFooter>
-                <Button className="w-full bg-primary/90 hover:bg-primary">Play Now</Button>
+                <Link href="https://heylink.me/truspin" target="_blank" className="w-full">
+                    <Button className="w-full bg-primary/90 hover:bg-primary">Play Now</Button>
+                </Link>
               </CardFooter>
             </Card>
           ))}

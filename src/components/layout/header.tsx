@@ -43,10 +43,14 @@ const Header = () => {
 
         <div className="flex flex-1 items-center justify-end space-x-2">
             <div className="md:hidden flex items-center space-x-2">
-                <Button variant="ghost" size="sm">Log In</Button>
-                <Button size="sm" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                    Sign Up
-                </Button>
+                <Link href="https://heylink.me/truspin" target="_blank">
+                    <Button variant="ghost" size="sm">Log In</Button>
+                </Link>
+                <Link href="https://heylink.me/truspin" target="_blank">
+                    <Button size="sm" className="bg-accent text-accent-foreground hover:bg-accent/90">
+                        Sign Up
+                    </Button>
+                </Link>
             </div>
             <Sheet open={isOpen} onOpenChange={setIsOpen}>
                 <SheetTrigger asChild>
@@ -90,10 +94,14 @@ const Header = () => {
 
 
         <div className="hidden md:flex flex-1 items-center justify-end space-x-2">
-          <Button variant="ghost">Log In</Button>
-          <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
-            Sign Up Now
-          </Button>
+            <Link href="https://heylink.me/truspin" target="_blank">
+                <Button variant="ghost">Log In</Button>
+            </Link>
+            <Link href="https://heylink.me/truspin" target="_blank">
+                <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
+                    Sign Up Now
+                </Button>
+            </Link>
         </div>
       </div>
     </header>
