@@ -1,5 +1,5 @@
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Download } from 'lucide-react';
 import Link from 'next/link';
 
 const HeroSection = () => {
@@ -17,6 +17,11 @@ const HeroSection = () => {
             <Link href="https://heylink.me/truspin" target="_blank">
                 <Button size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90 transition-transform hover:scale-105">
                     Join Now <ArrowRight className="ml-2 h-5 w-5" />
+                </Button>
+            </Link>
+             <Link href="/#install">
+                <Button size="lg" variant="outline" className="transition-transform hover:scale-105">
+                    Download Now <Download className="ml-2 h-5 w-5" />
                 </Button>
             </Link>
             </div>
