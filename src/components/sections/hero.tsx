@@ -19,7 +19,7 @@ const HeroSection = () => {
                     Join Now <ArrowRight className="ml-2 h-5 w-5" />
                 </Button>
             </Link>
-             <Link href="/#install">
+             <Link href="https://cr.go888king.com" target="_blank">
                 <Button size="lg" variant="outline" className="transition-transform hover:scale-105">
                     Download Now <Download className="ml-2 h-5 w-5" />
                 </Button>
